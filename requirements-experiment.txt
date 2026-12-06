@@ -37,7 +37,7 @@ docstring-parser==0.18.0
 einops==0.8.2
 executing==2.3.0
 fastjsonschema==2.22.2
-filelock==4.2.6
+filelock==4.3.0
 firecrawl==4.54.0
 fonttools==4.68.0
 fqdn==1.6.0
